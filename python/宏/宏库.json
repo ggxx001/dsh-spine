@@ -1,0 +1,108 @@
+{
+ "schema": 1,
+ "updated": "2026-11-30 00:35:45",
+ "dir": "D:\\嘎嘎大鱼\\插件\\dsh-spine\\python\\宏",
+ "n": 4,
+ "businesses": {
+  "演示生成": 4
+ },
+ "templates": [
+  {
+   "id": "b2",
+   "title": "演示生成：记事本追加-B2",
+   "business": "演示生成",
+   "risk": "write",
+   "n_steps": 1,
+   "file": "b2.chain.json",
+   "updated": "2026-11-30 00:31:29",
+   "valid": true,
+   "errors": [],
+   "warnings": [
+    "第 1 步 ops 还没有 identity（首跑会自动 bake）"
+   ],
+   "stats": {
+    "runs": 1,
+    "ok": 0,
+    "fail": 1,
+    "ms": [
+     1066
+    ],
+    "p50_ms": 1066,
+    "last": "2026-11-30 00:31:39",
+    "last_ok": false
+   }
+  },
+  {
+   "id": "c3",
+   "title": "演示生成：记事本追加-C3",
+   "business": "演示生成",
+   "risk": "write",
+   "n_steps": 1,
+   "file": "c3.chain.json",
+   "updated": "2026-11-30 00:31:54",
+   "valid": true,
+   "errors": [],
+   "warnings": [
+    "第 1 步 ops 还没有 identity（首跑会自动 bake）"
+   ],
+   "stats": {
+    "runs": 3,
+    "ok": 1,
+    "fail": 2,
+    "ms": [
+     1010,
+     1036,
+     3359
+    ],
+    "p50_ms": 1036,
+    "last": "2026-11-30 00:35:04",
+    "last_ok": true
+   }
+  },
+  {
+   "id": "demo-969837",
+   "title": "演示生成：记事本写字-插件版",
+   "business": "演示生成",
+   "risk": "write",
+   "n_steps": 1,
+   "file": "demo-969837.chain.json",
+   "updated": "2026-11-30 00:30:37",
+   "valid": true,
+   "errors": [],
+   "warnings": [
+    "第 1 步 ops 还没有 identity（首跑会自动 bake）"
+   ],
+   "stats": {
+    "runs": 0,
+    "ok": 0,
+    "fail": 0,
+    "ms": []
+   }
+  },
+  {
+   "id": "demo-970128",
+   "title": "演示生成：脊髓宏收尾",
+   "business": "演示生成",
+   "risk": "write",
+   "n_steps": 1,
+   "file": "demo-970128.chain.json",
+   "updated": "2026-11-30 00:35:28",
+   "valid": true,
+   "errors": [],
+   "warnings": [
+    "第 1 步 ops 还没有 identity（首跑会自动 bake）"
+   ],
+   "stats": {
+    "runs": 1,
+    "ok": 1,
+    "fail": 0,
+    "ms": [
+     3204
+    ],
+    "p50_ms": 3204,
+    "last": "2026-11-30 00:35:45",
+    "last_ok": true
+   }
+  }
+ ]
+}

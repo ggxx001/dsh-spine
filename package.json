@@ -1,0 +1,23 @@
+{
+  "name": "@local/dsh-spine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "脊髓（spine）：用真实鼠标键盘操作本机任何窗口——找元素、点、打字、按键、滚动、拖拽、验收。整包自带 python 内核与数据目录，可独立分享与改造。",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "python",
+    "data",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

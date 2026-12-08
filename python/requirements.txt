@@ -1,0 +1,8 @@
+pillow
+numpy
+opencv-python
+uiautomation
+pywin32
+websockets
+# 可选：图标识别（OmniParser）。装了才会用 vision 层，不装就跳过。
+# ultralytics

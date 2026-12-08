@@ -1,0 +1,73 @@
+{"ts": 1795970111774, "verb": "click", "args": ["--x", "500", "--y", "1050", "--window", "记事本", "--allow-now"]}
+{"ts": 1795970114719, "verb": "type", "args": ["--text", "脊髓宏收尾3"]}
+{"ts": 1795970121007, "verb": "key", "args": ["--keys", "ENTER", "--window", "记事本"]}
+{"ts": 1795970123378, "verb": "verify", "args": ["--text", "脊髓宏收尾3", "--window", "记事本"]}
+{"ts": 1795970128924, "verb": "macro", "args": ["learn", "--name", "脊髓宏收尾"]}
+{"ts": 1795970132645, "verb": "key", "args": ["--keys", "^a", "--window", "记事本"]}
+{"ts": 1795970135134, "verb": "key", "args": ["--keys", "DELETE", "--window", "记事本"]}
+{"ts": 1795970143240, "verb": "focus", "args": ["--window", "记事本"]}
+{"ts": 1795970143334, "verb": "click", "args": ["--x", "500", "--y", "1050", "--window", "记事本"]}
+{"ts": 1795970144242, "verb": "type", "args": ["--text", "脊髓宏收尾3"]}
+{"ts": 1795970144924, "verb": "key", "args": ["--keys", "ENTER", "--window", "记事本"]}
+{"ts": 1795970143240, "verb": "ops", "args": ["--ops", "{\"ops\": [{\"do\": \"focus\", \"window\": \"记事本\"}, {\"do\": \"click\", \"x\": \"500\", \"y\": \"1050\", \"window\": \"记事本\"}, {\"do\": \"type\", \"text\": \"脊髓宏收尾3\"}, {\"do\": \"key\", \"keys\": \"ENTER\", \"window\": \"记事本\"}]}", "--allow-write"]}
+{"ts": 1795970145396, "verb": "verify", "args": ["--text", "脊髓宏收尾3", "--window", "记事本"]}
+{"ts": 1795970142175, "verb": "macro", "args": ["--name", "demo-970128", "--allow-write"]}
+{"ts": 1795970147268, "verb": "verify", "args": ["--text", "脊髓宏收尾3", "--window", "记事本"]}
+{"ts": 1795970349260, "verb": "status", "args": []}
+{"ts": 1795971091543, "verb": "status", "args": []}
+{"ts": 1795971253075, "verb": "click", "args": ["--x", "1200", "--y", "1290", "--window", "维修师"]}
+{"ts": 1795971276418, "verb": "click", "args": ["--x", "1349", "--y", "1237", "--window", "维修师"]}
+{"ts": 1795971285184, "verb": "type", "args": ["--text", "脊髓自测，不发出去", "--window", "维修师", "--expect", "脊髓自测，不发出去"]}
+{"ts": 1795971293898, "verb": "key", "args": ["--keys", "^z", "--window", "维修师"]}
+{"ts": 1795973341885, "verb": "windows", "args": []}
+{"ts": 1795973472993, "verb": "see", "args": ["--window", "剪映专业版"]}
+{"ts": 1795973474029, "verb": "elements", "args": ["--window", "剪映专业版"]}
+{"ts": 1795973592515, "verb": "click", "args": ["--name", "开始创作", "--window", "剪映专业版", "--by", "ocr"]}
+{"ts": 1795974357378, "verb": "status", "args": []}
+{"ts": 1796001699867, "verb": "windows", "args": []}
+{"ts": 1796001747631, "verb": "windows", "args": []}
+{"ts": 1796001773552, "verb": "windows", "args": []}
+{"ts": 1796001794981, "verb": "windows", "args": []}
+{"ts": 1796001814052, "verb": "elements", "args": ["--window", "登录到全部行情主站"]}
+{"ts": 1796001829769, "verb": "click", "args": ["--name", "游客登录", "--window", "登录到全部行情主站"]}
+{"ts": 1796001887104, "verb": "icons", "args": ["--want", "40", "--window", "同花顺(9.60.90) - 上证指数"]}
+{"ts": 1796001923075, "verb": "click", "args": ["--x", "350", "--y", "70", "--window", "同花顺(9.60.90) - 上证指数"]}
+{"ts": 1796001937671, "verb": "windows", "args": []}
+{"ts": 1796002010056, "verb": "windows", "args": []}
+{"ts": 1796002020217, "verb": "elements", "args": ["--window", "同花顺"]}
+{"ts": 1796002087618, "verb": "windows", "args": []}
+{"ts": 1796002102188, "verb": "click", "args": ["--x", "885", "--y", "402", "--window", "同花顺", "--allow-now"]}
+{"ts": 1796002104735, "verb": "click", "args": ["--x", "1335", "--y", "948", "--window", "同花顺", "--allow-now"]}
+{"ts": 1796004216529, "verb": "windows", "args": []}
+{"ts": 1796005969535, "verb": "find", "args": ["--name", "登录", "--window", "同花顺(9.60.90) - 上证指数"]}
+{"ts": 1796005994891, "verb": "windows", "args": []}
+{"ts": 1796006061197, "verb": "focus", "args": ["--window", "同花顺"]}
+{"ts": 1796006062365, "verb": "click", "args": ["--x", "1283", "--y", "788", "--window", "同花顺", "--allow-now"]}
+{"ts": 1796006100964, "verb": "windows", "args": []}
+{"ts": 1796006120904, "verb": "windows", "args": []}
+{"ts": 1796006162549, "verb": "windows", "args": []}
+{"ts": 1796006218724, "verb": "windows", "args": []}
+{"ts": 1796006798796, "verb": "windows", "args": []}
+{"ts": 1796006885840, "verb": "windows", "args": []}
+{"ts": 1796006908705, "verb": "elements", "args": ["--window", "登录到全部行情主站"]}
+{"ts": 1796006950208, "verb": "windows", "args": []}
+{"ts": 1796006970593, "verb": "focus", "args": ["--window", "登录到全部行情主站"]}
+{"ts": 1796007066417, "verb": "focus", "args": ["--window", "登录到全部行情主站"]}
+{"ts": 1796007104945, "verb": "focus", "args": ["--window", "登录到全部行情主站"]}
+{"ts": 1796007223203, "verb": "windows", "args": []}
+{"ts": 1796007279203, "verb": "elements", "args": ["--window", "登录到全部行情主站"]}
+{"ts": 1796007303422, "verb": "click", "args": ["--x", "798", "--y", "605", "--window", "登录到全部行情主站", "--allow-now"]}
+{"ts": 1796007466769, "verb": "windows", "args": []}
+{"ts": 1796007522264, "verb": "click", "args": ["--x", "1283", "--y", "780", "--window", "同花顺", "--allow-now"]}
+{"ts": 1796007541687, "verb": "windows", "args": []}
+{"ts": 1796007627189, "verb": "windows", "args": []}
+{"ts": 1796007663234, "verb": "windows", "args": []}
+{"ts": 1796010463601, "verb": "windows", "args": []}
+{"ts": 1796010641270, "verb": "windows", "args": []}
+{"ts": 1796010656875, "verb": "elements", "args": ["--window", "同花顺"]}
+{"ts": 1796010670717, "verb": "find", "args": ["--name", "交易", "--full", "--window", "同花顺"]}
+{"ts": 1796010672590, "verb": "click", "args": ["--x", "760", "--y", "142", "--window", "同花顺(9.60.90) - 自选股"]}
+{"ts": 1796010670717, "verb": "act", "args": ["--name", "交易", "--window", "同花顺"]}
+{"ts": 1796010677911, "verb": "see", "args": []}
+{"ts": 1796010704038, "verb": "key", "args": ["--keys", "ESC", "--window", "同花顺"]}
+{"ts": 1796010733186, "verb": "windows", "args": []}

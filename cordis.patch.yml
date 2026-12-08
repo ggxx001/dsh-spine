@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-spine
+      name: '@local/dsh-spine'
+      config: {}

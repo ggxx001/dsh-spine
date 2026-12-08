@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "id": "c3",
+ "title": "演示生成：记事本追加-C3",
+ "business": "演示生成",
+ "risk": "write",
+ "requires": [
+  {
+   "kind": "window",
+   "title": "记事本",
+   "why": "这条链的动作用在这扇窗口里"
+  }
+ ],
+ "source_arc": null,
+ "params": {},
+ "steps": [
+  {
+   "do": "ops",
+   "ops": [
+    {
+     "do": "focus",
+     "window": "记事本"
+    },
+    {
+     "do": "click",
+     "x": "500",
+     "y": "1050",
+     "window": "记事本"
+    },
+    {
+     "do": "type",
+     "text": "宏验收B2"
+    },
+    {
+     "do": "key",
+     "keys": "ENTER",
+     "window": "记事本"
+    }
+   ],
+   "note": "由 spine record 录制生成"
+  }
+ ],
+ "post": [
+  {
+   "kind": "expect",
+   "window": "记事本",
+   "text": "宏验收B2"
+  }
+ ],
+ "notes": "演示一次→生成宏：动作来自实际执行序列；post 为空说明录制里没有 verify，跑完只保证动作发出去，不保证结果。"
+}

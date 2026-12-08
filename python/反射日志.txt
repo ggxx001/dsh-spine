@@ -1,0 +1,367 @@
+11-29 13:16:38  KEY 规范化: 'win+r' -> '^%r'
+11-29 13:16:38  KEY ^%r
+11-29 13:35:49  KEY ^v
+11-29 13:35:49  TYPE 30 chars (clipboard); saved=True restored=True
+11-29 13:35:50  KEY 规范化: 'ENTER' -> '{ENTER}'
+11-29 13:35:50  KEY {ENTER}
+11-29 13:38:48  CLICK left x1 (381,397) move=88ms
+11-29 13:39:23  CLICK left x1 (609,642) move=87ms
+11-29 13:58:15  CLICK left x1 (1416,298) move=189ms
+11-29 13:58:16  CLICK left x1 (1548,298) move=239ms
+11-29 13:58:17  CLICK left x1 (1548,232) move=187ms
+11-29 13:58:31  CLICK left x1 (1085,165) move=354ms
+11-29 13:58:32  CLICK left x1 (1151,165) move=188ms
+11-29 13:58:33  CLICK left x1 (1217,165) move=188ms
+11-29 13:58:34  CLICK left x1 (1350,165) move=238ms
+11-29 13:58:35  CLICK left x1 (1416,165) move=189ms
+11-29 13:58:36  CLICK left x1 (1482,165) move=187ms
+11-29 13:58:37  CLICK left x1 (1482,232) move=189ms
+11-29 13:58:38  CLICK left x1 (1151,232) move=324ms
+11-29 13:58:39  CLICK left x1 (1217,232) move=186ms
+11-29 13:58:40  CLICK left x1 (1283,232) move=188ms
+11-29 13:58:40  CLICK left x1 (1350,232) move=186ms
+11-29 13:58:41  CLICK left x1 (1416,232) move=188ms
+11-29 13:58:58  CLICK left x1 (1019,298) move=338ms
+11-29 13:58:59  CLICK left x1 (1085,298) move=188ms
+11-29 13:59:00  CLICK left x1 (1151,298) move=187ms
+11-29 13:59:01  CLICK left x1 (1217,298) move=188ms
+11-29 13:59:02  CLICK left x1 (1283,298) move=186ms
+11-29 13:59:03  CLICK left x1 (1350,298) move=189ms
+11-29 13:59:04  CLICK left x1 (1019,365) move=327ms
+11-29 13:59:05  CLICK left x1 (1151,365) move=240ms
+11-29 13:59:06  CLICK left x1 (1217,365) move=189ms
+11-29 13:59:07  CLICK left x1 (1283,365) move=189ms
+11-29 13:59:07  CLICK left x1 (1350,365) move=187ms
+11-29 13:59:08  CLICK left x1 (1019,431) move=325ms
+11-29 13:59:09  CLICK left x1 (1085,431) move=189ms
+11-29 13:59:10  CLICK left x1 (1151,431) move=189ms
+11-29 13:59:11  CLICK left x1 (1217,431) move=189ms
+11-29 13:59:39  KEY r
+11-29 13:59:45  CLICK left x1 (1280,10) move=351ms
+11-29 13:59:46  KEY r
+11-29 14:00:24  CLICK left x1 (1283,431) move=353ms
+11-29 14:00:36  CLICK left x1 (1548,698) move=339ms
+11-29 14:00:37  CLICK left x1 (1019,165) move=400ms
+11-29 14:00:55  CLICK left x1 (1085,165) move=187ms
+11-29 14:00:56  CLICK left x1 (1151,165) move=188ms
+11-29 14:00:57  CLICK left x1 (1217,165) move=189ms
+11-29 14:00:58  CLICK left x1 (1283,165) move=188ms
+11-29 14:00:59  CLICK left x1 (1019,232) move=303ms
+11-29 14:01:00  CLICK left x1 (1217,232) move=278ms
+11-29 14:01:01  CLICK left x1 (1019,298) move=277ms
+11-29 14:01:01  CLICK left x1 (1019,365) move=188ms
+11-29 14:01:02  CLICK left x1 (1085,365) move=189ms
+11-29 14:01:03  CLICK left x1 (1151,365) move=189ms
+11-29 14:01:04  CLICK left x1 (1019,431) move=250ms
+11-29 14:01:05  CLICK left x1 (1085,431) move=189ms
+11-29 14:01:06  CLICK left x1 (1151,431) move=192ms
+11-29 14:01:07  CLICK left x1 (1085,498) move=214ms
+11-29 14:01:08  CLICK left x1 (1151,498) move=189ms
+11-29 14:01:09  CLICK left x1 (1019,565) move=251ms
+11-29 14:01:10  CLICK left x1 (1085,565) move=189ms
+11-29 14:01:11  CLICK left x1 (1019,631) move=214ms
+11-29 14:01:12  CLICK left x1 (1019,698) move=189ms
+11-29 14:04:02  CLICK left x1 (1310,642) move=312ms
+11-29 14:04:12  CLICK left x1 (830,162) move=389ms
+11-29 14:04:13  CLICK left x1 (1730,162) move=425ms
+11-29 14:04:15  CLICK left x1 (830,1062) move=438ms
+11-29 14:04:16  CLICK left x1 (1730,1062) move=426ms
+11-29 14:04:38  CLICK left x1 (1730,462) move=377ms
+11-29 14:04:48  CLICK left x1 (1671,522) move=214ms
+11-29 14:04:49  CLICK left x1 (1730,522) move=188ms
+11-29 14:05:00  CLICK left x1 (1671,582) move=213ms
+11-29 14:05:01  CLICK left x1 (1730,582) move=187ms
+11-29 14:05:16  CLICK left x1 (830,522) move=427ms
+11-29 14:06:15  CLICK left x1 (1310,642) move=367ms
+11-29 14:06:23  CLICK left x1 (830,162) move=390ms
+11-29 14:06:24  CLICK left x1 (1730,162) move=428ms
+11-29 14:06:26  CLICK left x1 (830,1062) move=442ms
+11-29 14:06:27  CLICK left x1 (1730,1062) move=429ms
+11-29 14:07:39  CLICK left x1 (840,1367) move=429ms
+11-29 14:10:14  KEY #r
+11-29 14:12:47  CLICK left x1 (1310,642) move=313ms
+11-29 14:12:48  CLICK left x1 (830,162) move=388ms
+11-29 14:12:49  CLICK left x1 (1730,162) move=426ms
+11-29 14:12:50  CLICK left x1 (830,1062) move=439ms
+11-29 14:12:51  CLICK left x1 (1730,1062) move=426ms
+11-29 14:13:01  CLICK left x1 (1730,282) move=401ms
+11-29 14:13:02  CLICK left x1 (1130,342) move=376ms
+11-29 14:13:03  CLICK left x1 (1190,342) move=188ms
+11-29 14:13:04  CLICK left x1 (1730,342) move=378ms
+11-29 14:13:05  CLICK left x1 (1250,402) move=365ms
+11-29 14:13:06  CLICK left x1 (1310,462) move=214ms
+11-29 14:13:07  CLICK left x1 (1430,522) move=238ms
+11-29 14:13:08  CLICK left x1 (1430,582) move=190ms
+11-29 14:13:09  CLICK left x1 (1490,642) move=213ms
+11-29 14:13:10  CLICK left x1 (1490,702) move=188ms
+11-29 14:13:11  CLICK left x1 (1550,702) move=189ms
+11-29 14:13:12  CLICK left x1 (1550,762) move=189ms
+11-29 14:13:13  CLICK left x1 (1190,822) move=327ms
+11-29 14:13:14  CLICK left x1 (1250,822) move=187ms
+11-29 14:13:15  CLICK left x1 (1430,822) move=264ms
+11-29 14:13:15  CLICK left x1 (1490,822) move=187ms
+11-29 14:13:17  CLICK left x1 (1010,882) move=363ms
+11-29 14:13:17  CLICK left x1 (1190,942) move=277ms
+11-29 14:13:18  CLICK left x1 (1190,1002) move=189ms
+11-29 14:13:19  CLICK left x1 (1190,1062) move=188ms
+11-29 14:22:54  CLICK left x1 (110,990) move=442ms
+11-29 14:23:15  CLICK left x1 (250,990) move=251ms
+11-29 14:23:25  CLICK left x1 (250,660) move=327ms
+11-29 14:23:29  KEY ^v
+11-29 14:23:29  TYPE 7 chars (clipboard); saved=True restored=True
+11-29 14:24:10  CLICK left x1 (150,1117) move=352ms
+11-29 14:25:05  CLICK left x1 (150,1117) move=88ms
+11-29 14:28:24  CLICK left x1 (214,861) move=352ms
+11-29 14:30:39  CLICK left x1 (214,861) move=87ms
+11-29 14:33:28  CLICK left x1 (1534,807) move=441ms
+11-29 14:35:15  CLICK left x1 (1529,561) move=304ms
+11-29 14:35:28  CLICK left x1 (1529,563) move=89ms
+11-29 14:35:42  CLICK left x1 (1307,910) move=344ms
+11-29 14:35:55  CLICK left x1 (1310,903) move=102ms
+11-29 14:36:01  KEY 规范化: 'ENTER' -> '{ENTER}'
+11-29 14:36:01  KEY {ENTER}
+11-29 14:36:17  KEY 规范化: 'RIGHT' -> '{RIGHT}'
+11-29 14:36:17  KEY {RIGHT}
+11-29 14:36:55  CLICK left x1 (1318,790) move=228ms
+11-29 14:37:08  CLICK left x1 (1253,1082) move=320ms
+11-29 14:37:22  CLICK left x1 (1123,832) move=317ms
+11-29 14:37:35  CLICK left x1 (1334,596) move=317ms
+11-29 14:37:51  CLICK left x1 (1979,1123) move=422ms
+11-29 14:38:06  CLICK left x1 (1280,760) move=406ms
+11-29 14:38:19  CLICK left x1 (899,750) move=342ms
+11-29 14:38:33  CLICK left x1 (1256,1117) move=367ms
+11-29 14:38:47  CLICK left x1 (1979,1123) move=404ms
+11-29 14:50:35  CLICK left x1 (1280,1080) move=401ms
+11-29 14:50:49  CLICK left x1 (1280,1050) move=151ms
+11-29 14:51:44  CLICK left x1 (2000,1130) move=405ms
+11-29 14:52:12  CLICK left x1 (1266,742) move=418ms
+11-29 14:52:24  CLICK left x1 (1226,730) move=163ms
+11-29 14:52:36  CLICK left x1 (1304,1049) move=328ms
+11-29 14:52:47  CLICK left x1 (1304,974) move=201ms
+11-29 14:53:00  CLICK left x2 (1304,974) move=88ms
+11-29 14:53:19  CLICK left x1 (2000,1130) move=406ms
+11-29 14:53:44  CLICK left x1 (989,1049) move=444ms
+11-29 14:53:54  CLICK left x1 (1431,1064) move=353ms
+11-29 14:54:06  CLICK left x1 (989,1064) move=355ms
+11-29 14:54:22  CLICK left x1 (1289,1064) move=317ms
+11-29 14:54:39  CLICK left x1 (1289,1064) move=89ms
+11-29 14:54:51  CLICK left x1 (2000,1130) move=406ms
+11-29 14:55:07  CLICK left x1 (989,1049) move=443ms
+11-29 14:55:21  CLICK left x1 (1289,1049) move=317ms
+11-29 14:55:34  CLICK left x1 (1409,1049) move=240ms
+11-29 14:55:47  CLICK left x1 (2000,1130) move=379ms
+11-29 14:56:01  CLICK left x1 (1364,704) move=405ms
+11-29 14:56:14  CLICK left x1 (974,1064) move=367ms
+11-29 14:56:28  CLICK left x1 (989,1064) move=127ms
+11-29 14:56:50  CLICK left x1 (1000,880) move=279ms
+11-29 14:57:04  CLICK left x1 (974,1064) move=277ms
+11-29 14:57:10  CLICK left x1 (2000,1130) move=441ms
+11-29 14:57:22  CLICK left x1 (1349,967) move=391ms
+11-29 14:57:36  CLICK left x1 (2000,1130) move=400ms
+11-29 14:57:49  CLICK left x1 (1349,967) move=392ms
+11-29 14:58:05  CLICK left x1 (2000,1130) move=395ms
+11-29 14:58:50  CLICK left x1 (1214,952) move=419ms
+11-29 14:59:02  CLICK left x1 (1394,809) move=291ms
+11-29 14:59:08  CLICK left x1 (1214,952) move=291ms
+11-29 14:59:35  CLICK left x1 (1250,806) move=251ms
+11-29 14:59:46  CLICK left x1 (1281,764) move=177ms
+11-29 15:00:00  CLICK left x1 (1229,733) move=192ms
+11-29 15:00:07  CLICK left x1 (1229,618) move=229ms
+11-29 15:00:14  CLICK left x1 (1514,618) move=319ms
+11-29 15:00:26  CLICK left x1 (1259,1076) move=368ms
+11-29 15:00:40  CLICK left x1 (1117,569) move=364ms
+11-29 15:00:53  CLICK left x1 (1274,1117) move=380ms
+11-29 15:02:20  CLICK left x1 (1094,1086) move=340ms
+11-29 15:02:51  CLICK left x1 (1280,700) move=354ms
+11-29 15:03:07  CLICK left x1 (1229,1079) move=341ms
+11-29 15:03:21  CLICK left x1 (1454,1094) move=291ms
+11-29 15:03:37  CLICK left x1 (2000,1130) move=379ms
+11-29 15:04:15  CLICK left x1 (1226,730) move=416ms
+11-29 15:04:31  CLICK left x1 (959,1094) move=355ms
+11-29 15:04:47  CLICK left x1 (1124,1094) move=268ms
+11-29 15:05:02  CLICK left x1 (1394,1094) move=303ms
+11-29 15:05:18  CLICK left x1 (2000,1130) move=382ms
+11-29 15:05:33  CLICK left x1 (1280,700) move=420ms
+11-29 15:05:48  CLICK left x1 (959,1094) move=367ms
+11-29 15:06:17  KEY 规范化: 'ESCAPE' -> '{ESCAPE}'
+11-29 15:06:17  KEY {ESCAPE}
+11-29 15:06:32  CLICK left x1 (1379,919) move=355ms
+11-29 15:06:47  CLICK left x1 (1476,933) move=216ms
+11-29 15:07:02  CLICK left x1 (1379,617) move=329ms
+11-29 15:07:17  CLICK left x1 (1316,776) move=268ms
+11-29 15:07:31  CLICK left x1 (1281,1076) move=313ms
+11-29 15:07:45  CLICK left x1 (1514,558) move=381ms
+11-29 15:07:58  CLICK left x1 (1514,733) move=266ms
+11-29 15:08:14  CLICK left x1 (1300,700) move=292ms
+11-29 15:08:28  CLICK left x1 (1300,700) move=89ms
+11-29 15:08:41  CLICK left x1 (1300,700) move=90ms
+11-29 15:08:56  CLICK left x1 (1300,700) move=90ms
+11-29 15:09:10  CLICK left x1 (1300,700) move=88ms
+11-29 15:09:16  CLICK left x1 (1300,700) move=88ms
+11-29 15:09:29  CLICK left x1 (1300,700) move=89ms
+11-29 15:09:44  CLICK left x1 (1300,700) move=88ms
+11-29 15:09:56  CLICK left x1 (1300,700) move=89ms
+11-29 15:10:10  CLICK left x1 (1300,700) move=88ms
+11-29 15:10:26  CLICK left x1 (1300,700) move=89ms
+11-29 15:10:40  CLICK left x1 (1300,700) move=89ms
+11-29 15:10:53  CLICK left x1 (1300,700) move=88ms
+11-29 15:11:08  CLICK left x1 (1300,700) move=89ms
+11-29 15:11:24  CLICK left x1 (1300,700) move=89ms
+11-29 15:11:39  CLICK left x1 (1300,700) move=89ms
+11-29 15:11:53  CLICK left x1 (1300,700) move=88ms
+11-29 15:12:08  CLICK left x1 (1300,700) move=89ms
+11-29 15:12:21  CLICK left x1 (1300,700) move=88ms
+11-29 15:12:36  CLICK left x1 (1300,700) move=89ms
+11-29 15:12:53  CLICK left x1 (1300,700) move=88ms
+11-29 15:13:10  CLICK left x1 (1300,700) move=88ms
+11-29 15:13:23  CLICK left x1 (1300,700) move=88ms
+11-29 15:13:39  CLICK left x1 (1300,700) move=89ms
+11-29 15:13:54  CLICK left x1 (1300,700) move=88ms
+11-29 15:14:09  CLICK left x1 (1300,700) move=88ms
+11-29 15:14:38  CLICK left x1 (1199,727) move=228ms
+11-29 15:14:47  CLICK left x1 (1200,725) move=90ms
+11-29 15:14:55  CLICK left x1 (1724,659) move=368ms
+11-29 15:15:05  CLICK left x1 (1049,1094) move=417ms
+11-29 15:15:37  CLICK left x1 (1217,730) move=343ms
+11-29 15:16:28  CLICK left x1 (1754,743) move=364ms
+11-29 15:16:45  CLICK left x1 (1754,743) move=88ms
+11-29 15:16:58  CLICK left x1 (1184,727) move=378ms
+11-29 15:17:13  CLICK left x1 (1198,742) move=126ms
+11-29 15:17:21  CLICK left x1 (1761,742) move=380ms
+11-29 15:17:36  CLICK left x1 (1300,820) move=353ms
+11-29 15:17:51  CLICK left x1 (1124,674) move=291ms
+11-29 15:18:06  CLICK left x1 (1754,743) move=396ms
+11-29 15:18:13  CLICK left x1 (1709,742) move=164ms
+11-29 15:18:20  CLICK left x1 (1644,734) move=191ms
+11-29 15:18:37  CLICK left x1 (1004,597) move=391ms
+11-29 15:20:42  CLICK left x1 (982,1109) move=367ms
+11-29 15:26:02  CLICK left x2 (1169,1094) move=87ms
+11-29 15:56:07  DRAG (700,500)->(900,620)
+11-29 16:06:47  KEY 规范化: 'ESCAPE' -> '{ESCAPE}'
+11-29 16:06:47  KEY {ESCAPE}
+11-29 16:07:09  CLICK left x1 (1379,797) move=368ms
+11-29 16:08:04  CLICK left x1 (1409,409) move=341ms
+11-29 16:08:23  SCROLL down x3
+11-29 16:12:05  CLICK left x1 (1167,1068) move=330ms
+11-29 16:12:20  CLICK left x1 (1454,546) move=382ms
+11-29 16:14:38  CLICK left x1 (1163,1076) move=343ms
+11-29 16:17:44  KEY 规范化: 'ESCAPE' -> '{ESCAPE}'
+11-29 16:17:44  KEY {ESCAPE}
+11-29 16:17:52  CLICK left x1 (1379,797) move=326ms
+11-29 16:18:01  CLICK left x1 (1409,409) move=352ms
+11-29 16:18:12  CLICK left x1 (1631,797) move=356ms
+11-29 16:18:52  CLICK left x1 (1386,1076) move=344ms
+11-29 16:19:16  CLICK left x1 (1631,648) move=370ms
+11-29 16:19:33  CLICK left x1 (1386,1076) move=367ms
+11-29 16:19:41  CLICK left x1 (1175,1076) move=280ms
+11-29 16:20:00  CLICK left x1 (1379,545) move=382ms
+11-29 16:21:07  CLICK left x1 (1656,730) move=330ms
+11-29 16:22:24  CLICK left x1 (1574,1116) move=344ms
+11-29 16:22:45  CLICK left x1 (1574,1094) move=138ms
+11-29 16:26:41  CLICK left x1 (1979,1122) move=445ms
+11-29 16:27:00  CLICK left x1 (1679,751) move=370ms
+11-29 16:28:55  CLICK left x1 (1736,751) move=176ms
+11-29 16:29:02  CLICK left x1 (1736,751) move=89ms
+11-29 16:30:07  CLICK left x1 (1736,751) move=87ms
+11-29 16:30:28  CLICK left x1 (1680,736) move=191ms
+11-29 16:30:42  CLICK left x1 (1732,729) move=178ms
+11-29 16:30:58  CLICK left x1 (1743,729) move=116ms
+11-29 16:32:48  CLICK left x1 (1289,899) move=297ms
+11-29 16:38:24  CLICK left x1 (1087,1117) move=357ms
+11-29 16:38:39  CLICK left x1 (1280,720) move=357ms
+11-29 16:38:57  CLICK left x1 (1252,1117) move=343ms
+11-29 16:39:06  CLICK left x1 (1280,720) move=344ms
+11-29 16:39:24  CLICK left x1 (1979,1122) move=417ms
+11-29 16:39:41  CLICK left x1 (1174,705) move=432ms
+11-29 16:39:57  CLICK left x1 (1402,1117) move=358ms
+11-29 16:40:06  CLICK left x1 (1280,720) move=341ms
+11-29 16:40:22  CLICK left x1 (1694,717) move=344ms
+11-29 16:40:29  CLICK left x1 (1694,717) move=89ms
+11-29 16:40:46  CLICK left x1 (1402,1117) move=372ms
+11-29 16:40:53  CLICK left x1 (1280,720) move=343ms
+11-29 16:41:16  CLICK left x1 (1132,1087) move=345ms
+11-29 16:41:23  CLICK left x1 (1280,760) move=332ms
+11-29 16:45:19  CLICK left x1 (1736,717) move=360ms
+11-29 16:46:01  CLICK left x1 (1736,717) move=92ms
+11-29 16:46:16  CLICK left x1 (1736,717) move=88ms
+11-29 16:46:32  CLICK left x1 (1979,1122) move=356ms
+11-29 16:46:49  CLICK left x1 (1094,1117) move=418ms
+11-29 16:47:07  CLICK left x1 (1581,981) move=366ms
+11-29 16:47:23  CLICK left x1 (1295,850) move=319ms
+11-29 17:40:29  CLICK left x1 (1295,850) move=88ms
+11-29 17:47:27  CLICK left x1 (1295,850) move=96ms
+11-29 17:47:43  CLICK left x1 (1280,720) move=241ms
+11-29 17:48:00  CLICK left x1 (1280,720) move=90ms
+11-29 17:48:58  CLICK left x1 (1514,564) move=317ms
+11-29 17:49:16  CLICK left x1 (1514,564) move=88ms
+11-29 17:50:34  CLICK left x1 (1253,1082) move=371ms
+11-29 17:50:52  CLICK left x1 (1109,824) move=314ms
+11-29 17:51:10  CLICK left x1 (1279,1112) move=330ms
+11-29 17:51:43  CLICK left x1 (1079,1117) move=278ms
+11-29 17:51:49  CLICK left x1 (1280,720) move=358ms
+11-29 17:58:34  CLICK left x1 (1841,1184) move=404ms
+11-29 18:02:11  CLICK left x1 (1841,1184) move=401ms
+11-29 19:46:46  KEY %{TAB}
+11-29 19:46:57  KEY 规范化: 'ENTER' -> '{ENTER}'
+11-29 19:46:57  KEY {ENTER}
+11-29 19:47:12  KEY 规范化: 'ESC' -> '{ESC}'
+11-29 19:47:12  KEY {ESC}
+11-29 19:47:13  KEY S
+11-29 19:47:15  KEY S
+11-29 19:47:16  KEY S
+11-29 19:47:18  KEY S
+11-29 19:47:33  KEY 规范化: 'ENTER' -> '{ENTER}'
+11-29 19:47:33  KEY {ENTER}
+11-29 19:48:32  KEY 规范化: 'TAB' -> '{TAB}'
+11-29 19:48:32  KEY {TAB}
+11-29 19:48:41  KEY 规范化: 'TAB' -> '{TAB}'
+11-29 19:48:41  KEY {TAB}
+11-29 19:55:31  KEY %{TAB}
+11-29 22:54:40  CLICK left x1 (37,51) move=88ms
+11-29 23:08:20  CLICK left x1 (610,666) move=401ms
+11-30 00:30:16  CLICK left x1 (400,1000) move=428ms
+11-30 00:30:19  KEY ^v
+11-30 00:30:19  TYPE 7 chars (clipboard); saved=True restored=True
+11-30 00:30:25  KEY 规范化: 'ENTER' -> '{ENTER}'
+11-30 00:30:25  KEY {ENTER}
+11-30 00:31:11  CLICK left x1 (500,1050) move=226ms
+11-30 00:31:14  KEY ^v
+11-30 00:31:14  TYPE 5 chars (clipboard); saved=True restored=True
+11-30 00:31:17  KEY 规范化: 'ENTER' -> '{ENTER}'
+11-30 00:31:17  KEY {ENTER}
+11-30 00:35:02  CLICK left x1 (500,1050) move=88ms
+11-30 00:35:03  KEY ^v
+11-30 00:35:03  TYPE 5 chars (clipboard); saved=True restored=True
+11-30 00:35:03  KEY 规范化: 'ENTER' -> '{ENTER}'
+11-30 00:35:03  KEY {ENTER}
+11-30 00:35:12  CLICK left x1 (500,1050) move=88ms
+11-30 00:35:14  KEY ^v
+11-30 00:35:15  TYPE 6 chars (clipboard); saved=True restored=True
+11-30 00:35:21  KEY 规范化: 'ENTER' -> '{ENTER}'
+11-30 00:35:21  KEY {ENTER}
+11-30 00:35:32  KEY 规范化: 'ctrl+a' -> '^a'
+11-30 00:35:32  KEY ^a
+11-30 00:35:35  KEY 规范化: 'DELETE' -> '{DELETE}'
+11-30 00:35:35  KEY {DELETE}
+11-30 00:35:43  CLICK left x1 (500,1050) move=87ms
+11-30 00:35:44  KEY ^v
+11-30 00:35:44  TYPE 6 chars (clipboard); saved=True restored=True
+11-30 00:35:44  KEY 规范化: 'ENTER' -> '{ENTER}'
+11-30 00:35:44  KEY {ENTER}
+11-30 00:54:13  CLICK left x1 (1200,1290) move=314ms
+11-30 00:54:37  CLICK left x1 (1349,1237) move=252ms
+11-30 00:54:45  KEY ^v
+11-30 00:54:45  TYPE 9 chars (clipboard); saved=True restored=True
+11-30 00:54:53  KEY 规范化: 'ctrl+z' -> '^z'
+11-30 00:54:54  KEY ^z
+11-30 01:33:13  CLICK left x1 (1471,283) move=416ms
+11-30 09:23:51  CLICK left x1 (1538,888) move=351ms
+11-30 09:25:24  CLICK left x1 (350,70) move=440ms
+11-30 09:28:23  CLICK left x1 (885,402) move=437ms
+11-30 09:28:25  CLICK left x1 (1335,948) move=402ms
+11-30 10:34:23  CLICK left x1 (1283,788) move=425ms
+11-30 10:55:04  CLICK left x1 (798,605) move=375ms
+11-30 10:58:43  CLICK left x1 (1283,780) move=449ms
+11-30 11:51:14  CLICK left x1 (760,142) move=425ms
+11-30 11:51:44  KEY 规范化: 'ESC' -> '{ESC}'
+11-30 11:51:44  KEY {ESC}
